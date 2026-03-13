@@ -89,7 +89,7 @@ function Classgroups() {
                   fontWeight: 'bold',
                 }}
               >
-                <h5 className="mb-0">Chats</h5>
+                <h5 className="mb-0">CHATS</h5>
               </div>
               <Navbar>
                 <Container>
